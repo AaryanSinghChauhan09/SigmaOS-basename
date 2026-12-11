@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-basename"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "basename(1)-compatible directory/suffix stripper"
+upstream = []
+
+[contract]
+provides = ["basename"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "9 integration tests; differential checks vs GNU basename pass"
+next_milestone = "Maintained"

@@ -1,0 +1,28 @@
+# AGENTS.md — SigmaOS-basename
+
+## Build & Test
+
+```sh
+cargo build
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Rules
+
+- No unsafe code (`#![forbid(unsafe_code)]`).
+- No hardcoded secrets — env vars or secret manager only.
+- GPL-3.0-or-later. SigmaOS identity only; no upstream project references.
+- Single `main` branch; feature branches only for work needing tests.
+- Tests follow AAA pattern.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+- NO DEMO & NO STUB — real working code only.
+- Fidelity target: byte-identical observable behaviour vs the reference
+  `basename` tool where applicable.
+
+## Component notes
+
+- Trailing-slash stripping never yields an empty stem: "/" and "//" both
+  produce "/".
+- SUFFIX removal requires a non-empty remaining stem ("foo" "foo" -> "foo").
