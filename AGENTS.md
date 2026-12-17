@@ -26,3 +26,7 @@ cargo fmt --check
 - Trailing-slash stripping never yields an empty stem: "/" and "//" both
   produce "/".
 - SUFFIX removal requires a non-empty remaining stem ("foo" "foo" -> "foo").
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-basename-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
