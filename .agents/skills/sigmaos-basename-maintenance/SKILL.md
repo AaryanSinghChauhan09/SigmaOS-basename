@@ -1,6 +1,6 @@
 ---
 name: sigmaos-basename-maintenance
-description: Maintain SigmaOS-basename (system): basename(1)-compatible directory/suffix stripper
+description: "Maintain SigmaOS-basename (system): basename(1)-compatible directory/suffix stripper"
 ---
 
 # SigmaOS-basename Maintenance & Parity Skill
