@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  basename
+- Provides:  `basename`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
