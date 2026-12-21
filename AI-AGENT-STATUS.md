@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-basename
 - **Description:** basename(1)-compatible directory/suffix stripper
-- **Implementation:** Rust crate — 2 source file(s), ~943 LOC
+- **Implementation:** Rust — 3 source file(s), ~1068 LOC + 1 shell script(s), ~4 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: sync generated status/readme from fleet state (2026-12-21)
+- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
